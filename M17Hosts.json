@@ -1,7 +1,7 @@
 {
   "_metadata": {
     "filename": "M17Hosts.json",
-    "generated": "2026-12-30 16:12:26 UTC",
+    "generated": "2026-12-30 22:12:48 UTC",
     "source_url": "https://github.com/M17-Project/hostfiles",
     "attribution": "Reflector data provided by DVRef — https://dvref.com/",
     "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -24,7 +24,7 @@
       "sponsor": "cumbriaCQ.com",
       "country": "GB",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.070720Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.104285Z",
       "last_verified_at": "2026-12-15T15:56:18.435562Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -210,7 +210,7 @@
       "sponsor": "PY2PE",
       "country": "BR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.944188Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.980136Z",
       "last_verified_at": "2026-10-27T17:20:23.243607Z",
       "network_type": "business",
       "source": "mrefd"
@@ -232,7 +232,7 @@
       "sponsor": "020 Digital Multiprotocol Group",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.960879Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.013827Z",
       "last_verified_at": "2026-12-27T11:47:02.361630Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -259,7 +259,7 @@
       "sponsor": "PU2PNY",
       "country": "BR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.122681Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.226628Z",
       "last_verified_at": "2026-12-26T03:51:26.651690Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -305,7 +305,7 @@
       "sponsor": null,
       "country": "LU",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.106594Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.146870Z",
       "last_verified_at": "2026-10-24T11:06:24.316405Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -399,7 +399,7 @@
       "sponsor": "ne-dstar.org",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.082908Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.139073Z",
       "last_verified_at": "2026-10-22T18:34:52.788884Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -420,7 +420,7 @@
       "sponsor": "PY4EI",
       "country": "BR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.081695Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.974172Z",
       "last_verified_at": "2026-07-24T20:48:36.960026Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -579,7 +579,7 @@
       "sponsor": "KR9RK",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.940983Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.982911Z",
       "last_verified_at": "2026-12-01T18:02:41.906652Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -600,7 +600,7 @@
       "sponsor": "PY4EI",
       "country": "BR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.946553Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.983314Z",
       "last_verified_at": "2026-07-24T20:49:00Z",
       "network_type": "business",
       "source": "mrefd"
@@ -667,7 +667,7 @@
       "sponsor": "SV1IW",
       "country": "GR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.049407Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.071907Z",
       "last_verified_at": "2026-10-30T08:26:36.856743Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -717,7 +717,7 @@
       "sponsor": "XLX137",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.099947Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.172452Z",
       "last_verified_at": "2026-11-13T01:24:46.863369Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -784,7 +784,7 @@
       "sponsor": "ne-dstar.org",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.125866Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.032823Z",
       "last_verified_at": "2026-10-22T15:12:32.193677Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -853,7 +853,7 @@
       "sponsor": "NC1D",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.937418Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.979543Z",
       "last_verified_at": "2026-12-06T03:11:24.006557Z",
       "network_type": "business",
       "source": "mrefd"
@@ -972,7 +972,7 @@
       "sponsor": "Digital Voice GREECE",
       "country": "GR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.067201Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.109191Z",
       "last_verified_at": "2026-10-08T15:18:19.766896Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -1018,7 +1018,7 @@
       "sponsor": "K2HZE",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.155549Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.241838Z",
       "last_verified_at": "2026-12-01T12:20:48.672858Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1131,7 +1131,7 @@
       "sponsor": "FLEX RADIO",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.966312Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.106857Z",
       "last_verified_at": "2026-12-22T23:50:53.627519Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1177,7 +1177,7 @@
       "sponsor": "LW6EMN",
       "country": "AR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.947996Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.988146Z",
       "last_verified_at": "2026-11-29T18:31:22.157442Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1250,7 +1250,7 @@
       "sponsor": "HELLAS Zone Net! By SA7SVR",
       "country": "GR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.118133Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.147682Z",
       "last_verified_at": "2026-07-25T00:20:30.913745Z",
       "network_type": "business",
       "source": "mrefd"
@@ -1319,7 +1319,7 @@
       "sponsor": "W1BSB",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.062880Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.277994Z",
       "last_verified_at": "2026-12-01T05:00:03.292654Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1365,7 +1365,7 @@
       "sponsor": "AK4ZX",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.246524Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.399865Z",
       "last_verified_at": "2026-10-24T19:48:19.446476Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -1387,7 +1387,7 @@
       "sponsor": "C31AG",
       "country": "AD",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.943469Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.980641Z",
       "last_verified_at": "2026-08-09T14:02:29.102398Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1438,7 +1438,7 @@
       "sponsor": "N3BBF",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.105242Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:43.797072Z",
       "last_verified_at": "2026-12-21T08:01:36.231482Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -1463,7 +1463,7 @@
       "sponsor": "Chaverim of Greater Washington DC",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.941720Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.981163Z",
       "last_verified_at": "2026-10-12T05:21:33.905634Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1510,7 +1510,7 @@
       "sponsor": "145500.xyz",
       "country": "RO",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.988883Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.995475Z",
       "last_verified_at": "2026-10-29T14:20:50.772798Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1563,7 +1563,7 @@
       "sponsor": "KB2IDX",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.053456Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.078389Z",
       "last_verified_at": "2026-12-06T02:50:47.880527Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1609,7 +1609,7 @@
       "sponsor": "OZ-DMR Network",
       "country": "GB",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.141646Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.031728Z",
       "last_verified_at": "2026-12-13T17:08:28.024958Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1655,7 +1655,7 @@
       "sponsor": "UW0WU",
       "country": "UA",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.035463Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.064155Z",
       "last_verified_at": "2026-11-29T23:18:54.339976Z",
       "network_type": "business",
       "source": "mrefd"
@@ -1701,7 +1701,7 @@
       "sponsor": null,
       "country": "LU",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.241061Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.340647Z",
       "last_verified_at": "2026-10-17T13:10:52.031216Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -1726,7 +1726,7 @@
       "sponsor": "DMR TÜRKİYE",
       "country": "TR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.064131Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.069229Z",
       "last_verified_at": "2026-12-21T20:03:43.266877Z",
       "network_type": "business",
       "source": "mrefd"
@@ -1747,7 +1747,7 @@
       "sponsor": "WG5EEK",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.130961Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.246534Z",
       "last_verified_at": "2026-10-15T02:29:47.891698Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -1792,7 +1792,7 @@
       "sponsor": "F1PTL",
       "country": "FR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.948676Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.988759Z",
       "last_verified_at": "2026-11-30T16:51:14.993233Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -1813,7 +1813,7 @@
       "sponsor": "WX9KVH",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.108612Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.134080Z",
       "last_verified_at": "2026-07-25T00:32:23.781340Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1834,7 +1834,7 @@
       "sponsor": "KL7ET",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.025526Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.039242Z",
       "last_verified_at": "2026-11-24T01:10:38.047158Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1876,7 +1876,7 @@
       "sponsor": "NC4ES",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.985701Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.038537Z",
       "last_verified_at": "2026-12-23T00:16:48.528351Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -1905,7 +1905,7 @@
       "sponsor": "NK2I",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.938265Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.978863Z",
       "last_verified_at": "2026-12-28T01:45:04.671328Z",
       "network_type": "business",
       "source": "mrefd"
@@ -1951,7 +1951,7 @@
       "sponsor": "VK4MCU",
       "country": "AU",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.939094Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.981692Z",
       "last_verified_at": "2026-10-30T02:53:03.483094Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -2150,7 +2150,7 @@
       "sponsor": "M0XSI",
       "country": "GB",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.936607Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.978198Z",
       "last_verified_at": "2026-12-01T17:05:19.867329Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2171,7 +2171,7 @@
       "sponsor": "W0CHP",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.048570Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.085128Z",
       "last_verified_at": "2026-11-21T23:43:09.069869Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -2217,7 +2217,7 @@
       "sponsor": "9W2LWK",
       "country": "MY",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.121800Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.099617Z",
       "last_verified_at": "2026-10-31T10:24:04.661643Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2284,7 +2284,7 @@
       "sponsor": "RadioSC",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.169962Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.198568Z",
       "last_verified_at": "2026-10-31T03:35:59.267931Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2308,7 +2308,7 @@
       "sponsor": null,
       "country": "GB",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.959971Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.008607Z",
       "last_verified_at": "2026-11-26T23:35:48.712952Z",
       "network_type": "business",
       "source": "mrefd"
@@ -2329,7 +2329,7 @@
       "sponsor": "NE5IE",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.949311Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.000563Z",
       "last_verified_at": "2026-10-14T21:45:22.644993Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -2340,7 +2340,7 @@
       "slug": "m17-556",
       "url": "https://m17-556.kq4tnv.net",
       "dns": "m17-556.kq4tnv.net",
-      "ipv4": "163.5.171.54",
+      "ipv4": "108.45.63.6",
       "ipv6": null,
       "modules": [
         "B",
@@ -2353,7 +2353,7 @@
       "sponsor": "KQ4TNV",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.139802Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.232765Z",
       "last_verified_at": "2026-11-27T02:06:16.667072Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -2374,7 +2374,7 @@
       "sponsor": "LY3PH",
       "country": "LT",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.361992Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.396537Z",
       "last_verified_at": "2026-11-23T14:50:26.818551Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2420,7 +2420,7 @@
       "sponsor": "HS5BLO",
       "country": "TH",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.112428Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.164255Z",
       "last_verified_at": "2026-07-25T00:34:38.351047Z",
       "network_type": "business",
       "source": "mrefd"
@@ -2489,7 +2489,7 @@
       "sponsor": null,
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.050184Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.105118Z",
       "last_verified_at": "2026-12-20T15:36:54.212455Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2515,7 +2515,7 @@
       "sponsor": "PD3RFR",
       "country": "NL",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.649101Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.678631Z",
       "last_verified_at": "2026-10-31T23:49:04.222480Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -2561,7 +2561,7 @@
       "sponsor": "KV4S",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.040050Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.079250Z",
       "last_verified_at": "2026-11-23T04:17:06.194589Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2583,7 +2583,7 @@
       "sponsor": "Allstar_515930-Net.IT_Hub",
       "country": "IT",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.964978Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.004684Z",
       "last_verified_at": "2026-07-25T00:34:58.694356Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2652,7 +2652,7 @@
       "sponsor": "RAAG",
       "country": "GR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.206261Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.255826Z",
       "last_verified_at": "2026-10-30T08:21:21.839673Z",
       "network_type": "business",
       "source": "mrefd"
@@ -2698,7 +2698,7 @@
       "sponsor": "Future Oriented Gateways",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.167745Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.594868Z",
       "last_verified_at": "2026-12-07T02:35:10.019005Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2744,7 +2744,7 @@
       "sponsor": "kc1ujz",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.142708Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.149522Z",
       "last_verified_at": "2026-12-02T19:36:57.006817Z",
       "network_type": "business",
       "source": "mrefd"
@@ -2768,7 +2768,7 @@
       "sponsor": "WE0FUN Fun Machine Linked Repeater System",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.951967Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.992630Z",
       "last_verified_at": "2026-07-25T00:35:26.764989Z",
       "network_type": "business",
       "source": "mrefd"
@@ -2842,7 +2842,7 @@
       "sponsor": "KE4TZN",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.091978Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.237075Z",
       "last_verified_at": "2026-12-22T04:59:56.528342Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -2980,7 +2980,7 @@
       "sponsor": "DG2MAS",
       "country": "DE",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.153800Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.265816Z",
       "last_verified_at": "2026-10-25T16:21:34.836170Z",
       "network_type": "mixed",
       "source": "mrefd"
@@ -3001,7 +3001,7 @@
       "sponsor": "E20AE",
       "country": "TH",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.096649Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.262146Z",
       "last_verified_at": "2026-07-25T00:36:00.814977Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3022,7 +3022,7 @@
       "sponsor": "XLX910 - Washington, DC - Maryland - Virginia",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.010956Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.090565Z",
       "last_verified_at": "2026-07-25T00:36:10.682150Z",
       "network_type": "mobile",
       "source": "mrefd"
@@ -3089,7 +3089,7 @@
       "sponsor": "EA8EE",
       "country": "ES",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.045870Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.087514Z",
       "last_verified_at": "2026-10-07T16:14:28.551334Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3110,7 +3110,7 @@
       "sponsor": "HS0ZOE",
       "country": "TH",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.098401Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.151233Z",
       "last_verified_at": "2026-07-25T00:36:41.737125Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3220,7 +3220,7 @@
       "sponsor": null,
       "country": "LU",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.055016Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.212666Z",
       "last_verified_at": "2026-10-24T10:53:05.957523Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -3266,7 +3266,7 @@
       "sponsor": "F8KGK HamClub Station",
       "country": "FR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.116766Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.493056Z",
       "last_verified_at": "2026-10-24T19:23:59.188841Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -3333,7 +3333,7 @@
       "sponsor": null,
       "country": "DE",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.059449Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.257259Z",
       "last_verified_at": "2026-12-09T16:33:20.073304Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3376,7 +3376,7 @@
       "sponsor": "N6RBH",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.034154Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.058279Z",
       "last_verified_at": "2026-12-09T19:01:59.447409Z",
       "network_type": "business",
       "source": "mrefd"
@@ -3448,7 +3448,7 @@
       "sponsor": "HS3SXW",
       "country": "TH",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.945661Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.982497Z",
       "last_verified_at": "2026-12-02T16:44:16.153244Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3494,7 +3494,7 @@
       "sponsor": "N7MKY David Hunter",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.157879Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.167064Z",
       "last_verified_at": "2026-11-17T21:44:16.967240Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3536,7 +3536,7 @@
       "sponsor": "Backyard Repeater Group",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.132131Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.136151Z",
       "last_verified_at": "2026-12-09T23:14:56.250260Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3557,7 +3557,7 @@
       "sponsor": null,
       "country": "AU",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.028298Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.065482Z",
       "last_verified_at": "2026-08-19T04:40:08.909842Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3704,7 +3704,7 @@
       "sponsor": "EnKryP",
       "country": "CO",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.118936Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.233561Z",
       "last_verified_at": "2026-12-04T19:00:17.064320Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3753,7 +3753,7 @@
       "sponsor": "ok1lbc",
       "country": "CZ",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.403547Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.264783Z",
       "last_verified_at": "2026-07-25T00:38:32.098041Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -3820,7 +3820,7 @@
       "sponsor": "KN1B- Doghouse Network",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.956340Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.993881Z",
       "last_verified_at": "2026-07-30T19:20:34.100092Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -3844,7 +3844,7 @@
       "sponsor": "freestar.network",
       "country": "GB",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.002452Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.043764Z",
       "last_verified_at": "2026-08-18T23:25:55.127324Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -3891,7 +3891,7 @@
       "sponsor": "HS1AB",
       "country": "TH",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.057301Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.086851Z",
       "last_verified_at": "2026-07-25T00:38:43.296296Z",
       "network_type": "business",
       "source": "mrefd"
@@ -3914,7 +3914,7 @@
       "sponsor": "EMA IP NETWORK",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.959174Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.987379Z",
       "last_verified_at": "2026-11-14T05:27:13.918535Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -3943,7 +3943,7 @@
       "sponsor": "w6vs",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.962167Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.002100Z",
       "last_verified_at": "2026-09-18T19:28:22.162199Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4013,7 +4013,7 @@
       "sponsor": "F4LML",
       "country": "FR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.568807Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.566791Z",
       "last_verified_at": "2026-10-17T13:49:36.416661Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4034,7 +4034,7 @@
       "sponsor": "F5DAN",
       "country": "FR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.182842Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.217533Z",
       "last_verified_at": "2026-12-23T04:35:21.335422Z",
       "network_type": "business",
       "source": "mrefd"
@@ -4058,7 +4058,7 @@
       "sponsor": "ARI F.V.G.",
       "country": "IT",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.120315Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.165076Z",
       "last_verified_at": "2026-07-25T00:39:17.968644Z",
       "network_type": "business",
       "source": "mrefd"
@@ -4103,7 +4103,7 @@
       "sponsor": "HP3ICC",
       "country": "PA",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.014918Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.044680Z",
       "last_verified_at": "2026-12-09T01:53:17.998208Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -4220,7 +4220,7 @@
       "sponsor": "IZ0THD",
       "country": "IT",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.110261Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.218956Z",
       "last_verified_at": "2026-11-01T14:57:45.174338Z",
       "network_type": "business",
       "source": "mrefd"
@@ -4336,7 +4336,7 @@
       "sponsor": "SP5PA",
       "country": "PL",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.998691Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.040797Z",
       "last_verified_at": "2026-09-12T17:56:59.560216Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4409,7 +4409,7 @@
       "sponsor": "K0EG Digital Voice Neus",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.029428Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.054992Z",
       "last_verified_at": "2026-12-23T22:08:15.570579Z",
       "network_type": "business",
       "source": "mrefd"
@@ -4507,7 +4507,7 @@
       "sponsor": "David PA7LIM",
       "country": "NL",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.042311Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.082851Z",
       "last_verified_at": "2026-11-07T20:49:57.594311Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4645,7 +4645,7 @@
       "sponsor": "K8LRC",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.933279Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.977285Z",
       "last_verified_at": "2026-10-02T22:51:27.529770Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4691,7 +4691,7 @@
       "sponsor": "K0RET",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.935588Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.976281Z",
       "last_verified_at": "2026-11-28T16:05:50.265332Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4716,7 +4716,7 @@
       "sponsor": "XE1E",
       "country": "MX",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.990650Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.033762Z",
       "last_verified_at": "2026-12-21T04:51:45.367019Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4744,7 +4744,7 @@
       "sponsor": "K0MGS",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.127816Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.071212Z",
       "last_verified_at": "2026-12-30T04:22:58.965321Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4766,7 +4766,7 @@
       "sponsor": "N9KRG",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.939728Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.982113Z",
       "last_verified_at": "2026-12-15T03:00:57.663263Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4790,7 +4790,7 @@
       "sponsor": "K6HP",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.982965Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.015435Z",
       "last_verified_at": "2026-11-11T19:01:54.499734Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -4811,7 +4811,7 @@
       "sponsor": "KN4EWT",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.488441Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.301258Z",
       "last_verified_at": "2026-11-07T04:55:04.404106Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -4913,7 +4913,7 @@
       "sponsor": "WB8OUE",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.992859Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.026792Z",
       "last_verified_at": "2026-12-24T23:37:26.058451Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -4938,7 +4938,7 @@
       "sponsor": "KC2VRJ",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.214462Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.261297Z",
       "last_verified_at": "2026-12-22T00:07:21.487457Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5076,7 +5076,7 @@
       "sponsor": "KJ7T",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.944764Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.991532Z",
       "last_verified_at": "2026-10-19T15:57:14.242534Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5336,7 +5336,7 @@
       "sponsor": "Lookout Mountain Amateur Radio Community",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.961526Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.002854Z",
       "last_verified_at": "2026-11-20T16:30:10.537278Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5385,7 +5385,7 @@
       "sponsor": "K6BIV",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.989905Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.067418Z",
       "last_verified_at": "2026-11-16T18:46:57.932045Z",
       "network_type": "business",
       "source": "mrefd"
@@ -5464,7 +5464,7 @@
       "sponsor": null,
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.947234Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:41.984258Z",
       "last_verified_at": "2026-10-15T08:05:11.942872Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5606,7 +5606,7 @@
       "sponsor": "HS5TQA",
       "country": "TH",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.317325Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.620809Z",
       "last_verified_at": "2026-10-29T08:30:18.224940Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -5627,7 +5627,7 @@
       "sponsor": "Türk Amatör Dijital Ağı",
       "country": "TR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.136417Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.380277Z",
       "last_verified_at": "2026-12-27T07:10:30.777263Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5673,7 +5673,7 @@
       "sponsor": "Türk Amatör Dijital Ağı",
       "country": "TR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.133772Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.228460Z",
       "last_verified_at": "2026-12-27T07:10:37.269470Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5719,7 +5719,7 @@
       "sponsor": "BV5DJ",
       "country": "TW",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:41.996760Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.037669Z",
       "last_verified_at": "2026-11-16T12:07:29.164797Z",
       "network_type": "business",
       "source": "mrefd"
@@ -5764,7 +5764,7 @@
       "sponsor": "Utah Digital Repeater Network",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.044171Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.224760Z",
       "last_verified_at": "2026-11-06T19:20:25.193458Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5785,7 +5785,7 @@
       "sponsor": "cumbriacq.com",
       "country": "GB",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.107615Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.175277Z",
       "last_verified_at": "2026-12-09T18:09:20.405326Z",
       "network_type": "hosting",
       "source": "mrefd"
@@ -5854,7 +5854,7 @@
       "sponsor": "Who Cares ARG",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.102296Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.158056Z",
       "last_verified_at": "2026-11-22T16:43:52.088229Z",
       "network_type": "residential",
       "source": "mrefd"
@@ -5875,7 +5875,7 @@
       "sponsor": "KE7WIL",
       "country": "US",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.047292Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.111161Z",
       "last_verified_at": "2026-11-18T17:42:27.507434Z",
       "network_type": "business",
       "source": "mrefd"
@@ -5924,7 +5924,7 @@
       "sponsor": "JA3YAI",
       "country": "JP",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.538990Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.625256Z",
       "last_verified_at": "2026-07-25T00:46:14.677447Z",
       "network_type": "business",
       "source": "mrefd"
@@ -5960,6 +5960,27 @@
       "source": "mrefd"
     },
     {
+      "designator": "M17-YLH",
+      "name": "Yorkshire Link M17",
+      "slug": "m17-ylh",
+      "url": "https://hub.yorkshirelink.uk/",
+      "dns": "hub.yorkshirelink.uk",
+      "ipv4": "82.21.58.196",
+      "ipv6": null,
+      "modules": [
+        "A"
+      ],
+      "encrypted": [],
+      "port": 17000,
+      "sponsor": "2E0LXY",
+      "country": "GB",
+      "ip_source": "dns",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.221983Z",
+      "last_verified_at": "2026-12-30T17:42:31.815493Z",
+      "network_type": "residential",
+      "source": "mrefd"
+    },
+    {
       "designator": "M17-YLV",
       "name": "M17 YALOVA",
       "slug": "m17-ylv",
@@ -5979,7 +6000,7 @@
       "sponsor": "TA2KW",
       "country": "TR",
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:48:42.253358Z",
+      "dns_cache_updated_at": "2026-12-30T21:48:42.304454Z",
       "last_verified_at": "2026-12-22T09:39:04.534834Z",
       "network_type": "business",
       "source": "mrefd"
@@ -6039,7 +6060,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.050008Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.111115Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -6155,7 +6176,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.000833Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.172791Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -6227,7 +6248,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.968863Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.002107Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -6311,7 +6332,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.116367Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.192390Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -6343,7 +6364,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.264006Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.338699Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -6435,7 +6456,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.108764Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.166138Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -6529,7 +6550,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.298457Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.319180Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -6589,7 +6610,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.969881Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.010349Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -6680,7 +6701,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.058192Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.620158Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -6769,7 +6790,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.308453Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.041146Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -6802,7 +6823,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.244023Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.259345Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -6829,7 +6850,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.337488Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.369734Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -6905,7 +6926,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.279793Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.268848Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -6932,7 +6953,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.146706Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.201563Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7021,7 +7042,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.188998Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.296209Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -7048,7 +7069,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.166758Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.200756Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -7146,7 +7167,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.075042Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.119196Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7173,7 +7194,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.002298Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.037678Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7228,7 +7249,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.305054Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.428468Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7357,7 +7378,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.182862Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.442741Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -7388,7 +7409,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.314300Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.306977Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7429,7 +7450,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.001586Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.047377Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -7461,7 +7482,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.107924Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.094978Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -7497,7 +7518,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.981149Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.042759Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7532,7 +7553,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.997840Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.033834Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -7700,7 +7721,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.198812Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.257036Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -7797,7 +7818,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.236120Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.244400Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7860,7 +7881,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.999400Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.067710Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -7902,7 +7923,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.272092Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.262422Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7927,7 +7948,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.979318Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.016785Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -7951,7 +7972,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.283123Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.313486Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -7987,7 +8008,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.617515Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.419340Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -8022,7 +8043,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.388551Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.403219Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -8076,7 +8097,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.344604Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.542335Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -8136,7 +8157,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.008327Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.051523Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -8279,7 +8300,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.253083Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.258019Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -8340,7 +8361,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.145509Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.197400Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -8423,7 +8444,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.147597Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.362840Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -8455,7 +8476,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.022576Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.107750Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -8701,7 +8722,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.971859Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.012329Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -8760,7 +8781,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.294731Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.496086Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -8802,7 +8823,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.118649Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.170272Z",
       "network_type": "residential",
       "port": 17000,
       "source": "urfd"
@@ -8826,7 +8847,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.972730Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.007867Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -8853,7 +8874,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.121087Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.210120Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -8923,7 +8944,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.110876Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.389711Z",
       "network_type": "mobile",
       "port": 17000,
       "source": "urfd"
@@ -9007,7 +9028,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:07.980558Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.017426Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -9031,7 +9052,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.424448Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.315920Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -9058,7 +9079,7 @@
       ],
       "modules": [],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.425687Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.514631Z",
       "network_type": "hosting",
       "port": 17000,
       "source": "urfd"
@@ -9173,7 +9194,7 @@
         }
       ],
       "ip_source": "dns",
-      "dns_cache_updated_at": "2026-12-30T15:36:08.317165Z",
+      "dns_cache_updated_at": "2026-12-30T21:36:08.346235Z",
       "network_type": "business",
       "port": 17000,
       "source": "urfd"
@@ -9193,7 +9214,7 @@
       "port": 17000,
       "sponsor": "KC1AWV",
       "country": "US",
-      "dns_cache_updated_at": "2026-12-30T15:47:36.702148Z",
+      "dns_cache_updated_at": "2026-12-30T21:47:36.742222Z",
       "last_verified_at": "2026-05-07T11:44:00.609017Z",
       "source": "vex"
     },
@@ -9209,7 +9230,7 @@
       "port": 17000,
       "sponsor": "W3LBY",
       "country": "US",
-      "dns_cache_updated_at": "2026-12-30T15:47:36.761636Z",
+      "dns_cache_updated_at": "2026-12-30T21:47:36.737014Z",
       "last_verified_at": "2026-12-10T23:18:42.167468Z",
       "source": "vex"
     },
@@ -9231,7 +9252,7 @@
       "port": 17000,
       "sponsor": "KC1UJZ",
       "country": "US",
-      "dns_cache_updated_at": "2026-12-30T15:47:36.726509Z",
+      "dns_cache_updated_at": "2026-12-30T21:47:36.730848Z",
       "last_verified_at": "2026-11-08T21:55:46.690800Z",
       "source": "vex"
     },
@@ -9253,7 +9274,7 @@
       "port": 17000,
       "sponsor": "UBA-LGE",
       "country": "BE",
-      "dns_cache_updated_at": "2026-12-30T15:47:36.917599Z",
+      "dns_cache_updated_at": "2026-12-30T21:47:37.001877Z",
       "last_verified_at": "2026-10-03T21:21:22.460416Z",
       "source": "vex"
     },
@@ -9296,7 +9317,7 @@
       "port": 17002,
       "sponsor": "N6JET",
       "country": "US",
-      "dns_cache_updated_at": "2026-12-30T15:47:36.717309Z",
+      "dns_cache_updated_at": "2026-12-30T21:47:36.761629Z",
       "last_verified_at": "2026-11-03T04:52:38.912993Z",
       "source": "vex"
     }
